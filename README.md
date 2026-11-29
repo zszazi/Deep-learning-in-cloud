@@ -50,8 +50,8 @@ Ever had a laptop 💻 which is not powerful enough to run your models , forget 
 | Nimblebox | https://nimblebox.ai | [pricing :label: ](https://nimblebox.ai) | Free $10 worth of cloud credits |
 | NoctHost | https://nocthost.com/gpu-vps | [pricing :label: hourly billing, NVIDIA A16 16 GB from $0.66/hr, RTX 4000 Ada 20 GB from $0.73/hr, A40 48 GB at $2.40/hr; pay by card or crypto](https://nocthost.com/gpu-vps) | - |
 | Nvidia cloud | [Nvidia Cloud GPU](https://www.nvidia.com/en-us/data-center/gpu-cloud-computing/) | - | - |
-| One Stop System | https://onestopsystems.com/ | - | - |
 | OctaSpace | https://octa.space | [pricing :label: decentralized peer-to-peer GPU marketplace, per-hour pricing set by providers; RTX 3090 from ~$0.12/hr, RTX 4090 from ~$0.27/hr, RTX 5090 from ~$0.34/hr, RTX PRO 6000 (96 GB) from ~$1.05/hr; Docker containers and KVM VMs with GPU passthrough](https://console.octa.space/marketplace/compute) | - |
+| One Stop System | https://onestopsystems.com/ | - | - |
 | Paperspace | https://www.paperspace.com | [pricing :label: ](https://www.paperspace.com/pricing) | [Referal Program Available](https://www.paperspace.com/) |
 | puzl.ee | https://puzl.cloud/gpu-cloud | Rent a fraction of A100 for 0.40EUR/h | Free cloud Kubernetes API, up to 10 GPUs per pod |
 | QIT | https://qit.energy | [pricing :label: L40s from $1.25/hr, H100 $3.08/hr, H200 $3.51/hr, B200 $4.68/hr; serverless + reserved; Model API](https://qit.energy/pricing) | $1.56 free credits for new business-email accounts |
