@@ -61,6 +61,7 @@ Ever had a laptop 💻 which is not powerful enough to run your models , forget 
 | Symbioza | https://symbioza.dev | [prepaid credit, from $10](https://symbioza.dev/pricing) | - |
 | TensorDock | https://www.tensordock.com/ | [pricing :label: ](https://dashboard.tensordock.com/deploy) | Discounts to FOOS, students and researchers |
 | Vast.ai | https://vast.ai | [pricing :label: ](https://cloud.vast.ai/create/) | - |
+| VRAMfarm | https://vramfarm.com | [pricing :label: per-minute billing in EUR, RTX 3060 from €0.12/hr, RTX 4090 from €0.62/hr, RTX 5090 from €0.85/hr, A100 80GB from €1.50/hr, H100 from €5.55/hr; ComfyUI, vLLM, chat and text-to-speech templates; API and MCP server; EU company](https://vramfarm.com/en/pricing/) | - |
 | VoltageGPU | https://voltagegpu.com | [pricing :label: ](https://voltagegpu.com/pricing) | - |
 
 
