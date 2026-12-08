@@ -45,6 +45,7 @@ Ever had a laptop 💻 which is not powerful enough to run your models , forget 
 | [Lambda](https://lambda.ai/) | https://lambda.ai/cloud | [Starting at $0.60/hr for a 1x A10 and $1.10/hr for a 1x A100](https://lambda.ai/cloud) | - | 
 | Lantern Works | https://thelanternworks.com/?ref=deep-learning-in-cloud | [Free comparison :label: tracks on-demand GPU cloud rental prices across multiple providers](https://thelanternworks.com/gpu/price-comparison/?ref=deep-learning-in-cloud) | Free, no sign-up |
 | Leadergpu | https://www.leadergpu.com | [pricing :label: ](https://www.leadergpu.com) | - |
+| Linux GPU | https://linuxgpu.eu/en/ | [pricing :label: flat monthly billing in EUR; dedicated RTX 4000 SFF Ada 20 GB at 187 EUR/month, share of an RTX PRO 4000 Blackwell at 79 EUR/month, KVM VPS with an Intel UHD 770 (OpenVINO inference, video transcoding; no CUDA) from 14.99 EUR/month; EU company, servers in France, Germany and Finland](https://linuxgpu.eu/en/#pricing) | - |
 | Lium | https://lium.io | [pricing :label: per-second billing, live per-GPU prices for H100, H200, B200 and RTX 4090/5090](https://lium.io/pricing) | - |
 | Lumino AI | https://www.luminoai.in | [pricing :label: RTX 4090 from ~$1.10/hr, A100 80GB from ~$2.35/hr, per-second INR billing](https://www.luminoai.in/gpu) | - |
 | Nimblebox | https://nimblebox.ai | [pricing :label: ](https://nimblebox.ai) | Free $10 worth of cloud credits |
