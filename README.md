@@ -60,6 +60,7 @@ Ever had a laptop 💻 which is not powerful enough to run your models , forget 
 | RunPod | https://www.runpod.io/ | [pricing :label: Starting at $1.99/hr for 1x H100, $0.34/hr for 1x 4090, $3.99/hr for 1x H200](https://www.runpod.io/pricing) | [Research & startup credits programs available](https://www.runpod.io/) |
 | Symbioza | https://symbioza.dev | [prepaid credit, from $10](https://symbioza.dev/pricing) | - |
 | TensorDock | https://www.tensordock.com/ | [pricing :label: ](https://dashboard.tensordock.com/deploy) | Discounts to FOOS, students and researchers |
+| TXO Server | https://txoserver.com/products/gpu-dedicated | [pricing :label: dedicated GPU servers billed monthly with full root access: RTX 4060 8 GB from $178.80/mo, RTX 4090 24 GB from $423.55/mo, A100 80 GB from $1,870.80/mo; pay by card, USDT or USDC](https://txoserver.com/products/gpu-dedicated) | - |
 | Vast.ai | https://vast.ai | [pricing :label: ](https://cloud.vast.ai/create/) | - |
 | VoltageGPU | https://voltagegpu.com | [pricing :label: ](https://voltagegpu.com/pricing) | - |
 
