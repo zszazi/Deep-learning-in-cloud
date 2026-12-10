@@ -29,6 +29,7 @@ Ever had a laptop 💻 which is not powerful enough to run your models , forget 
 | [Dataoorts](https://dataoorts.com/) | https://dataoorts.com/ | [pricing :label: Starting at $0.55/hr for 1x A100, $0.69/hr for 1x H100 and $0.88 for 1x GH200](https://dataoorts.com/pricing/) | - |
 | Deepnote | https://deepnote.com/ | Currently in Beta | - |
 | Deploybase | https://deploybase.ai/ | [pricing](https://deploybase.ai/) | - |
+| EverXCloud | https://everxcloud.ai | NVIDIA B300 288 GB, H200 and RTX PRO 6000 rented with per-second billing, plus a marketplace where hosts list their GPUs; free [LLM VRAM calculator](https://everxcloud.ai/en/tools/llm-vram-calculator) and a [remote MCP server](https://everxcloud.ai/mcp) | - |
 | Exoscale | https://www.exoscale.com/gpu/ | [pricing :label: ](https://www.exoscale.com/pricing/#/gpu/small) | - |
 | Golem | https://golem.network | - | - |
 | Google Cloud Platform | https://cloud.google.com/gpu/ | [pricing :label: ](https://cloud.google.com/pricing/) | $300 [credits](https://cloud.google.com/free/) |
