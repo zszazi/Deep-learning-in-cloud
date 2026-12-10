@@ -16,8 +16,10 @@ Ever had a laptop 💻 which is not powerful enough to run your models , forget 
 | Ace Cloud | [acecloudhosting.com](https://www.acecloudhosting.com/) | [pay as you go](https://www.acecloudhosting.com/public-cloud/pricing/) | [$300 credits] (https://www.acecloudhosting.com/public-cloud/gpu/) |
 | Activeloop | https://www.activeloop.ai | - | - |
 | Alibaba cloud | https://www.alibabacloud.com/ | [Pay as you go](https://www.alibabacloud.com/product/gpu/pricing) | $300 [credits](https://www.alibabacloud.com/campaign/free-trial) |
+| Apidly | https://apidly.com | [pricing :label: per-second billing from prepaid credit; ready-made templates (Jupyter, ComfyUI, Ollama, vLLM), spending limits and idle auto-stop; API, CLI, SDKs](https://apidly.com/pricing) | - |
+| Avian | https://avian.io/compute/ | [pricing :label: dedicated 8-GPU B200 from $3.42/GPU-hr and B300 from $4.23/GPU-hr, prepaid 12 to 36 month terms](https://avian.io/compute/) | - |
 | AWS Sagemaker | https://aws.amazon.com/sagemaker/ | [pricing :label: ](https://aws.amazon.com/sagemaker/pricing/) | [Free plans](https://aws.amazon.com/free/) |
-| AxForge | https://axforge.ai/gpu/ | [pricing :label: dedicated NVIDIA DGX Spark (GB10, 128 GB unified memory) in Spain and RTX 3060 / RTX 5090 in Sweden, by the hour, week, month or year, full SSH access; EU company](https://axforge.ai/pricing/) | 3M free serverless API tokens every 30 days, no card (API only, not GPU hours) |
+| AxForge | https://axforge.ai/gpu/ | [pricing :label: dedicated NVIDIA DGX Spark (GB10, 128 GB unified memory) in Spain and RTX 3060 / RTX 5090 in Sweden, by the hour, week, month or year, full SSH access; EU company](https://axforge.ai/pricing/) | 3M free serverless API tokens every 30 days after a card check, nothing charged (API only, not GPU hours) |
 | Azure | https://azure.microsoft.com/en-in/products/machine-learning/ | [pricing :label: ](https://azure.microsoft.com/en-in/pricing/) | $200 [credits](https://azure.microsoft.com/en-us/pricing/purchase-options/azure-account?icid=azurefreeaccount) |
 | Cirrascale | https://www.cirrascale.com | [pricing :label:](https://www.cirrascale.com/) | - |
 | Cloudalize (now Radian Arc) | [radianarc.com](https://www.radianarc.com/) | - | - |
@@ -30,6 +32,7 @@ Ever had a laptop 💻 which is not powerful enough to run your models , forget 
 | Exoscale | https://www.exoscale.com/gpu/ | [pricing :label: ](https://www.exoscale.com/pricing/#/gpu/small) | - |
 | Golem | https://golem.network | - | - |
 | Google Cloud Platform | https://cloud.google.com/gpu/ | [pricing :label: ](https://cloud.google.com/pricing/) | $300 [credits](https://cloud.google.com/free/) |
+| GPU Desk | https://gpudesk.in | [Free price table :label: rupee price per GPU-hour with 18% GST across Indian clouds and hyperscalers, each with source link and fetch time, refreshed every 6 hours, IndiaAI portal rates alongside, CC BY 4.0 monthly index](https://gpudesk.in/offers/) | Free, no sign-up |
 | GPU Price Index | https://gpu-cloud-prices.pages.dev | [Free price index :label: observed on-demand and Spot prices in USD per GPU-hour, each with source link and observation time, auto-refreshed, JSON/RSS exports, CC BY 4.0 data](https://gpu-cloud-prices.pages.dev/data/) | Free, no sign-up |
 | gpu.nz | https://gpu.nz | [per-minute :label: RTX 3090 from ~$0.32/hr, RTX 4090 from ~$0.45/hr, H100 from ~$2.69/hr; paid in rubles via SBP or crypto; one-click ComfyUI, Jupyter, Ollama, vLLM templates](https://gpu.nz/en/pricing) | - |
 | GPUeater | https://gpueater.com | [pricing :label: ](https://gpueater.com/#pricing) | - |
@@ -45,23 +48,29 @@ Ever had a laptop 💻 which is not powerful enough to run your models , forget 
 | [Lambda](https://lambda.ai/) | https://lambda.ai/cloud | [Starting at $0.60/hr for a 1x A10 and $1.10/hr for a 1x A100](https://lambda.ai/cloud) | - | 
 | Lantern Works | https://thelanternworks.com/?ref=deep-learning-in-cloud | [Free comparison :label: tracks on-demand GPU cloud rental prices across multiple providers](https://thelanternworks.com/gpu/price-comparison/?ref=deep-learning-in-cloud) | Free, no sign-up |
 | Leadergpu | https://www.leadergpu.com | [pricing :label: ](https://www.leadergpu.com) | - |
+| Linux GPU | https://linuxgpu.eu/en/ | [pricing :label: flat monthly billing in EUR; dedicated RTX 4000 SFF Ada 20 GB at 187 EUR/month, share of an RTX PRO 4000 Blackwell at 79 EUR/month, KVM VPS with an Intel UHD 770 (OpenVINO inference, video transcoding; no CUDA) from 14.99 EUR/month; EU company, servers in France, Germany and Finland](https://linuxgpu.eu/en/#pricing) | - |
 | Lium | https://lium.io | [pricing :label: per-second billing, live per-GPU prices for H100, H200, B200 and RTX 4090/5090](https://lium.io/pricing) | - |
 | Lumino AI | https://www.luminoai.in | [pricing :label: RTX 4090 from ~$1.10/hr, A100 80GB from ~$2.35/hr, per-second INR billing](https://www.luminoai.in/gpu) | - |
+| NEOXIS | https://neoxis.ai | [pricing :label: dedicated bare-metal server with 8x RTX PRO 6000 Blackwell Server Edition (768 GB GPU memory) in Sofia, Bulgaria (EU), from $1.80/GPU-hour, billed monthly for the whole server, 3-month minimum](https://neoxis.ai/pricing/) | - |
 | Nimblebox | https://nimblebox.ai | [pricing :label: ](https://nimblebox.ai) | Free $10 worth of cloud credits |
 | NoctHost | https://nocthost.com/gpu-vps | [pricing :label: hourly billing, NVIDIA A16 16 GB from $0.66/hr, RTX 4000 Ada 20 GB from $0.73/hr, A40 48 GB at $2.40/hr; pay by card or crypto](https://nocthost.com/gpu-vps) | - |
 | Nvidia cloud | [Nvidia Cloud GPU](https://www.nvidia.com/en-us/data-center/gpu-cloud-computing/) | - | - |
+| OctaSpace | https://octa.space | [pricing :label: decentralized peer-to-peer GPU marketplace, per-hour pricing set by providers; RTX 3090 from ~$0.12/hr, RTX 4090 from ~$0.27/hr, RTX 5090 from ~$0.34/hr, RTX PRO 6000 (96 GB) from ~$1.05/hr; Docker containers and KVM VMs with GPU passthrough](https://console.octa.space/marketplace/compute) | - |
 | One Stop System | https://onestopsystems.com/ | - | - |
 | Paperspace | https://www.paperspace.com | [pricing :label: ](https://www.paperspace.com/pricing) | [Referal Program Available](https://www.paperspace.com/) |
 | puzl.ee | https://puzl.cloud/gpu-cloud | Rent a fraction of A100 for 0.40EUR/h | Free cloud Kubernetes API, up to 10 GPUs per pod |
 | QIT | https://qit.energy | [pricing :label: L40s from $1.25/hr, H100 $3.08/hr, H200 $3.51/hr, B200 $4.68/hr; serverless + reserved; Model API](https://qit.energy/pricing) | $1.56 free credits for new business-email accounts |
+| Rackloom | https://rackloom.in | [GPUs from $0.10/hr, prepaid per-second billing; RTX 4090, H100, H200, B200 and more](https://rackloom.in/gpus) | - |
 | Radeon Cloud | https://radeon.anruicloud.com/?utm_source=github&utm_medium=deep-learning-in-cloud&utm_campaign=awesome-dlcloud | [Pay as you go](https://radeon.anruicloud.com/) | Free tier — ROCm GPU notebooks on AMD Radeon (Colab-style) |
 | Rapid Switch | https://www.rapidswitch.com | [pricing :label: ](https://www.rapidswitch.com/dedicated-servers/low-price-guarantee/) | - |
 | Runcrate | https://runcrate.ai/?utm_source=deep-learning-in-cloud&utm_medium=directory&utm_campaign=gpu_pricing | [pricing :label: per-second billing, live per-GPU prices for H200, H100, A100, L40S and RTX 4090/5090; 1-8 GPUs per instance; CLI and MCP server](https://runcrate.ai/pricing?utm_source=deep-learning-in-cloud&utm_medium=directory&utm_campaign=gpu_pricing) | - |
 | RunPod | https://www.runpod.io/ | [pricing :label: Starting at $1.99/hr for 1x H100, $0.34/hr for 1x 4090, $3.99/hr for 1x H200](https://www.runpod.io/pricing) | [Research & startup credits programs available](https://www.runpod.io/) |
 | Symbioza | https://symbioza.dev | [prepaid credit, from $10](https://symbioza.dev/pricing) | - |
 | TensorDock | https://www.tensordock.com/ | [pricing :label: ](https://dashboard.tensordock.com/deploy) | Discounts to FOOS, students and researchers |
+| TXO Server | https://txoserver.com/products/gpu-dedicated | [pricing :label: dedicated GPU servers billed monthly with full root access: RTX 4060 8 GB from $178.80/mo, RTX 4090 24 GB from $423.55/mo, A100 80 GB from $1,870.80/mo; pay by card, USDT or USDC](https://txoserver.com/products/gpu-dedicated) | - |
 | Vast.ai | https://vast.ai | [pricing :label: ](https://cloud.vast.ai/create/) | - |
 | VoltageGPU | https://voltagegpu.com | [pricing :label: ](https://voltagegpu.com/pricing) | - |
+| VRAMfarm | https://vramfarm.com | [pricing :label: per-minute billing in EUR, RTX 3060 from €0.12/hr, RTX 4090 from €0.62/hr, RTX 5090 from €0.85/hr, A100 80GB from €1.50/hr, H100 from €5.55/hr; ComfyUI, vLLM, chat and text-to-speech templates; API and MCP server; EU company](https://vramfarm.com/en/pricing/) | - |
 
 
 # Deploy your model as a Web app
@@ -109,6 +118,7 @@ Working on Serious Enterprise Level projects that has potential to serve million
 | Seldon Core | https://seldon.io/ | - | - |
 | Valohai | https://valohai.com | [pricing :label: ](https://valohai.com/pricing/) | - |
 
+
 # Perks and offers
 If you are a student or researcher you can get extra credts , contact the provider
 
@@ -120,6 +130,7 @@ If you are a student or researcher you can get extra credts , contact the provid
 * AWS Cloud Credits for Research -[link](https://aws.amazon.com/government-education/research-and-technical-computing/cloud-credit-for-research/)
 * Nvidia Academic Hardware Grant Program- [link](https://www.nvidia.com/en-us/industries/higher-education-research/academic-grant-program/)
 * Public and funded compute beyond cloud credits (NAIRR Pilot, EuroHPC AI Factories, UK AI Research Resource and more), 52 programmes with eligibility and dated official links - [ComputeFinder](https://computefinder.net/free-compute)
+* Free tiers and trial credits on LLM inference APIs, 95 providers with limits, whether a card is required and dated source links, as open MIT data - [Free LLM API Hub](https://github.com/pacocartones/free-llm-api-hub)
 * **If you are a Startup** then google has you covered wth Startup Program giving you credits from **$1000 to $100000** - [link](https://cloud.google.com/startup)
 * Google giving cluster of **1000 TPUs to researcher** In total, this cluster delivers a total of more than **180 petaflops of raw compute power!** [techcrunch link](https://techcrunch.com/2017/05/17/the-tensorflow-research-cloud-program-gives-the-latest-cloud-tpus-to-scientists/)  - [application link](https://sites.research.google/trc/)
 * Google cloud Education Grant - [link](https://cloud.google.com/edu/)
