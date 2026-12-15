@@ -24,6 +24,7 @@ Ever had a laptop 💻 which is not powerful enough to run your models , forget 
 | Cirrascale | https://www.cirrascale.com | [pricing :label:](https://www.cirrascale.com/) | - |
 | Cloudalize (now Radian Arc) | [radianarc.com](https://www.radianarc.com/) | - | - |
 | CloudGPU | https://cloudgpu.app/?utm_source=github&utm_medium=referral&utm_campaign=202611_seg10_student&utm_content=gh_deep_learning_in_cloud | [pricing :label: per-minute billing (rounded up, 1-minute minimum), live per-GPU prices for RTX 3090, RTX 4090, RTX 5090, RTX A6000, A100 and RTX PRO 6000; OpenAI-compatible model API](https://cloudgpu.app/pricing?utm_source=github&utm_medium=referral&utm_campaign=202611_seg10_student&utm_content=gh_deep_learning_in_cloud) | - |
+| CZB | https://czb.com/en/gpu-rental.html | [pricing :label: live per-GPU prices by the hour, RTX 3090 and 4090 to H100, H200, B200 and B300, from a prepaid USDT balance; root SSH, Jupyter, CLI, Python SDK and REST API, idle auto-stop; machines come from a third-party marketplace](https://czb.com/en/gpu-rental.html#gpus) | - |
 | DataCrunch | https://verda.com/ | V100 at $0.69/h | - |
 | Dataiku | https://www.dataiku.com | - | [Free Plans](https://www.dataiku.com/product/get-started/) |
 | [Dataoorts](https://dataoorts.com/) | https://dataoorts.com/ | [pricing :label: Starting at $0.55/hr for 1x A100, $0.69/hr for 1x H100 and $0.88 for 1x GH200](https://dataoorts.com/pricing/) | - |
