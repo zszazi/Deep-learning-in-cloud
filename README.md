@@ -60,6 +60,7 @@ Ever had a laptop 💻 which is not powerful enough to run your models , forget 
 | Paperspace | https://www.paperspace.com | [pricing :label: ](https://www.paperspace.com/pricing) | [Referal Program Available](https://www.paperspace.com/) |
 | puzl.ee | https://puzl.cloud/gpu-cloud | Rent a fraction of A100 for 0.40EUR/h | Free cloud Kubernetes API, up to 10 GPUs per pod |
 | QIT | https://qit.energy | [pricing :label: L40s from $1.25/hr, H100 $3.08/hr, H200 $3.51/hr, B200 $4.68/hr; serverless + reserved; Model API](https://qit.energy/pricing) | $1.56 free credits for new business-email accounts |
+| QuickPod | https://quickpod.io | [pricing :label: GPU and CPU marketplace, on-demand and interruptible pods; RTX 3090 and RTX 4090 from ~$0.10/hr, H100 from ~$2.50/hr](https://quickpod.io/pricing) | - |
 | Rackloom | https://rackloom.in | [GPUs from $0.10/hr, prepaid per-second billing; RTX 4090, H100, H200, B200 and more](https://rackloom.in/gpus) | - |
 | Radeon Cloud | https://radeon.anruicloud.com/?utm_source=github&utm_medium=deep-learning-in-cloud&utm_campaign=awesome-dlcloud | [Pay as you go](https://radeon.anruicloud.com/) | Free tier — ROCm GPU notebooks on AMD Radeon (Colab-style) |
 | Rapid Switch | https://www.rapidswitch.com | [pricing :label: ](https://www.rapidswitch.com/dedicated-servers/low-price-guarantee/) | - |
