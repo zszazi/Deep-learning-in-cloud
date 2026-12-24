@@ -21,20 +21,24 @@ Ever had a laptop 💻 which is not powerful enough to run your models , forget 
 | AWS Sagemaker | https://aws.amazon.com/sagemaker/ | [pricing :label: ](https://aws.amazon.com/sagemaker/pricing/) | [Free plans](https://aws.amazon.com/free/) |
 | AxForge | https://axforge.ai/gpu/ | [pricing :label: dedicated NVIDIA DGX Spark (GB10, 128 GB unified memory) in Spain and RTX 3060 / RTX 5090 in Sweden, by the hour, week, month or year, full SSH access; EU company](https://axforge.ai/pricing/) | 3M free serverless API tokens every 30 days after a card check, nothing charged (API only, not GPU hours) |
 | Azure | https://azure.microsoft.com/en-in/products/machine-learning/ | [pricing :label: ](https://azure.microsoft.com/en-in/pricing/) | $200 [credits](https://azure.microsoft.com/en-us/pricing/purchase-options/azure-account?icid=azurefreeaccount) |
+| CapaCloud | https://www.capa.cloud/researchers | [pricing :label: RTX 3090 $0.22/hr, RTX 4090 $0.44/hr, RTX 5090 $0.69/hr, billed per minute](https://www.capa.cloud/researchers?utm_source=github-deep-learning-in-cloud&utm_medium=offpage&utm_campaign=students-providers&utm_content=researchers) | - |
 | Cirrascale | https://www.cirrascale.com | [pricing :label:](https://www.cirrascale.com/) | - |
 | Cloudalize (now Radian Arc) | [radianarc.com](https://www.radianarc.com/) | - | - |
 | CloudGPU | https://cloudgpu.app/?utm_source=github&utm_medium=referral&utm_campaign=202611_seg10_student&utm_content=gh_deep_learning_in_cloud | [pricing :label: per-minute billing (rounded up, 1-minute minimum), live per-GPU prices for RTX 3090, RTX 4090, RTX 5090, RTX A6000, A100 and RTX PRO 6000; OpenAI-compatible model API](https://cloudgpu.app/pricing?utm_source=github&utm_medium=referral&utm_campaign=202611_seg10_student&utm_content=gh_deep_learning_in_cloud) | - |
+| CZB | https://czb.com/en/gpu-rental.html | [pricing :label: live per-GPU prices by the hour, RTX 3090 and 4090 to H100, H200, B200 and B300, from a prepaid USDT balance; root SSH, Jupyter, CLI, Python SDK and REST API, idle auto-stop; machines come from a third-party marketplace](https://czb.com/en/gpu-rental.html#gpus) | - |
 | DataCrunch | https://verda.com/ | V100 at $0.69/h | - |
 | Dataiku | https://www.dataiku.com | - | [Free Plans](https://www.dataiku.com/product/get-started/) |
 | [Dataoorts](https://dataoorts.com/) | https://dataoorts.com/ | [pricing :label: Starting at $0.55/hr for 1x A100, $0.69/hr for 1x H100 and $0.88 for 1x GH200](https://dataoorts.com/pricing/) | - |
 | Deepnote | https://deepnote.com/ | Currently in Beta | - |
 | Deploybase | https://deploybase.ai/ | [pricing](https://deploybase.ai/) | - |
+| EverXCloud | https://everxcloud.ai | NVIDIA B300 288 GB, H200 and RTX PRO 6000 rented with per-second billing, plus a marketplace where hosts list their GPUs; free [LLM VRAM calculator](https://everxcloud.ai/en/tools/llm-vram-calculator) and a [remote MCP server](https://everxcloud.ai/mcp) | - |
 | Exoscale | https://www.exoscale.com/gpu/ | [pricing :label: ](https://www.exoscale.com/pricing/#/gpu/small) | - |
 | Golem | https://golem.network | - | - |
 | Google Cloud Platform | https://cloud.google.com/gpu/ | [pricing :label: ](https://cloud.google.com/pricing/) | $300 [credits](https://cloud.google.com/free/) |
 | GPU Desk | https://gpudesk.in | [Free price table :label: rupee price per GPU-hour with 18% GST across Indian clouds and hyperscalers, each with source link and fetch time, refreshed every 6 hours, IndiaAI portal rates alongside, CC BY 4.0 monthly index](https://gpudesk.in/offers/) | Free, no sign-up |
 | GPU Price Index | https://gpu-cloud-prices.pages.dev | [Free price index :label: observed on-demand and Spot prices in USD per GPU-hour, each with source link and observation time, auto-refreshed, JSON/RSS exports, CC BY 4.0 data](https://gpu-cloud-prices.pages.dev/data/) | Free, no sign-up |
 | gpu.nz | https://gpu.nz | [per-minute :label: RTX 3090 from ~$0.32/hr, RTX 4090 from ~$0.45/hr, H100 from ~$2.69/hr; paid in rubles via SBP or crypto; one-click ComfyUI, Jupyter, Ollama, vLLM templates](https://gpu.nz/en/pricing) | - |
+| GPUCompare.cloud | https://gpucompare.cloud | [Free price comparison :label: 34 GPUs at 32 providers, refreshed every 6 hours, with the cost of a million LLM tokens, of Blender rendering and of 1,000 FLUX images per card](https://gpucompare.cloud) | Free, no sign-up |
 | GPUeater | https://gpueater.com | [pricing :label: ](https://gpueater.com/#pricing) | - |
 | GPULab | https://gpulab.io | [pricing :label: ](https://gpulab.io/pricing/) | - |
 | GPUwerk | https://gpuwerk.com | [pricing :label: dedicated NVIDIA DGX Spark (GB10, 128 GB unified memory) from $0.79/hr, two-node 256 GB cluster $1.79/hr, per-minute billing; Europe, North America, East Asia](https://gpuwerk.com/pricing/) | - |
@@ -50,6 +54,7 @@ Ever had a laptop 💻 which is not powerful enough to run your models , forget 
 | Leadergpu | https://www.leadergpu.com | [pricing :label: ](https://www.leadergpu.com) | - |
 | Linux GPU | https://linuxgpu.eu/en/ | [pricing :label: flat monthly billing in EUR; dedicated RTX 4000 SFF Ada 20 GB at 187 EUR/month, share of an RTX PRO 4000 Blackwell at 79 EUR/month, KVM VPS with an Intel UHD 770 (OpenVINO inference, video transcoding; no CUDA) from 14.99 EUR/month; EU company, servers in France, Germany and Finland](https://linuxgpu.eu/en/#pricing) | - |
 | Lium | https://lium.io | [pricing :label: per-second billing, live per-GPU prices for H100, H200, B200 and RTX 4090/5090](https://lium.io/pricing) | - |
+| localaiprices | https://localaiprices.com/rent/ | [Free price table :label: daily Runpod and Vast.ai GPU prices in USD and EUR, plus OVHcloud and Scaleway H100 prices in EUR before VAT, with the rental hours that equal the price of buying a Mac or Strix Halo box](https://localaiprices.com/rent/) | Free, no sign-up |
 | Lumino AI | https://www.luminoai.in | [pricing :label: RTX 4090 from ~$1.10/hr, A100 80GB from ~$2.35/hr, per-second INR billing](https://www.luminoai.in/gpu) | - |
 | NEOXIS | https://neoxis.ai | [pricing :label: dedicated bare-metal server with 8x RTX PRO 6000 Blackwell Server Edition (768 GB GPU memory) in Sofia, Bulgaria (EU), from $1.80/GPU-hour, billed monthly for the whole server, 3-month minimum](https://neoxis.ai/pricing/) | - |
 | Nimblebox | https://nimblebox.ai | [pricing :label: ](https://nimblebox.ai) | Free $10 worth of cloud credits |
@@ -60,10 +65,11 @@ Ever had a laptop 💻 which is not powerful enough to run your models , forget 
 | Paperspace | https://www.paperspace.com | [pricing :label: ](https://www.paperspace.com/pricing) | [Referal Program Available](https://www.paperspace.com/) |
 | puzl.ee | https://puzl.cloud/gpu-cloud | Rent a fraction of A100 for 0.40EUR/h | Free cloud Kubernetes API, up to 10 GPUs per pod |
 | QIT | https://qit.energy | [pricing :label: L40s from $1.25/hr, H100 $3.08/hr, H200 $3.51/hr, B200 $4.68/hr; serverless + reserved; Model API](https://qit.energy/pricing) | $1.56 free credits for new business-email accounts |
+| QuickPod | https://quickpod.io | [pricing :label: GPU and CPU marketplace, on-demand and interruptible pods; RTX 3090 and RTX 4090 from ~$0.10/hr, H100 from ~$2.50/hr](https://quickpod.io/pricing) | - |
 | Rackloom | https://rackloom.in | [GPUs from $0.10/hr, prepaid per-second billing; RTX 4090, H100, H200, B200 and more](https://rackloom.in/gpus) | - |
 | Radeon Cloud | https://radeon.anruicloud.com/?utm_source=github&utm_medium=deep-learning-in-cloud&utm_campaign=awesome-dlcloud | [Pay as you go](https://radeon.anruicloud.com/) | Free tier — ROCm GPU notebooks on AMD Radeon (Colab-style) |
 | Rapid Switch | https://www.rapidswitch.com | [pricing :label: ](https://www.rapidswitch.com/dedicated-servers/low-price-guarantee/) | - |
-| Runcrate | https://runcrate.ai/?utm_source=deep-learning-in-cloud&utm_medium=directory&utm_campaign=gpu_pricing | [pricing :label: per-second billing, live per-GPU prices for H200, H100, A100, L40S and RTX 4090/5090; 1-8 GPUs per instance; CLI and MCP server](https://runcrate.ai/pricing?utm_source=deep-learning-in-cloud&utm_medium=directory&utm_campaign=gpu_pricing) | - |
+| Runcrate | https://www.runcrate.ai | [pricing :label: AI cloud with live on-demand pricing and $0 egress for B300, B200, H200, H100, A100, MI300X, L40S, RTX PRO 6000 and RTX 5090 (1-8 GPUs per node); CLI and MCP server](https://www.runcrate.ai/pricing) | - |
 | RunPod | https://www.runpod.io/ | [pricing :label: Starting at $1.99/hr for 1x H100, $0.34/hr for 1x 4090, $3.99/hr for 1x H200](https://www.runpod.io/pricing) | [Research & startup credits programs available](https://www.runpod.io/) |
 | Symbioza | https://symbioza.dev | [prepaid credit, from $10](https://symbioza.dev/pricing) | - |
 | TensorDock | https://www.tensordock.com/ | [pricing :label: ](https://dashboard.tensordock.com/deploy) | Discounts to FOOS, students and researchers |
