@@ -25,6 +25,7 @@ Ever had a laptop 💻 which is not powerful enough to run your models , forget 
 | Cirrascale | https://www.cirrascale.com | [pricing :label:](https://www.cirrascale.com/) | - |
 | Cloudalize (now Radian Arc) | [radianarc.com](https://www.radianarc.com/) | - | - |
 | CloudGPU | https://cloudgpu.app/?utm_source=github&utm_medium=referral&utm_campaign=202611_seg10_student&utm_content=gh_deep_learning_in_cloud | [pricing :label: per-minute billing (rounded up, 1-minute minimum), live per-GPU prices for RTX 3090, RTX 4090, RTX 5090, RTX A6000, A100 and RTX PRO 6000; OpenAI-compatible model API](https://cloudgpu.app/pricing?utm_source=github&utm_medium=referral&utm_campaign=202611_seg10_student&utm_content=gh_deep_learning_in_cloud) | - |
+| CoreHu | https://corehu.com | [pricing :label: per-second billing, live per-GPU prices for RTX 3090/4090/5090, A100, H100, H200 and B200, visible without sign-up; vLLM, Ollama, ComfyUI and PyTorch setups; MCP server](https://corehu.com/gpu-prices) | - |
 | CZB | https://czb.com/en/gpu-rental.html | [pricing :label: live per-GPU prices by the hour, RTX 3090 and 4090 to H100, H200, B200 and B300, from a prepaid USDT balance; root SSH, Jupyter, CLI, Python SDK and REST API, idle auto-stop; machines come from a third-party marketplace](https://czb.com/en/gpu-rental.html#gpus) | - |
 | DataCrunch | https://verda.com/ | V100 at $0.69/h | - |
 | Dataiku | https://www.dataiku.com | - | [Free Plans](https://www.dataiku.com/product/get-started/) |
