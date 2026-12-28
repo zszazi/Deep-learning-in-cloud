@@ -135,6 +135,7 @@ If you are a student or researcher you can get extra credts , contact the provid
 * Test Drive Nvidia GPU [link](https://www.nvidia.com/en-us/data-center/)
 
 * AWS Cloud Credits for Research -[link](https://aws.amazon.com/government-education/research-and-technical-computing/cloud-credit-for-research/)
+* Simafri VPS for Students gives students at partner schools of Fondation Simafri a free CPU VPS (1 vCPU, 2 GB RAM, 20 GB NVMe, root SSH) for 10 months, to put a model demo or an API online - [link](https://www.simafri.com/en/free-vps-for-students/)
 * Nvidia Academic Hardware Grant Program- [link](https://www.nvidia.com/en-us/industries/higher-education-research/academic-grant-program/)
 * Public and funded compute beyond cloud credits (NAIRR Pilot, EuroHPC AI Factories, UK AI Research Resource and more), 52 programmes with eligibility and dated official links - [ComputeFinder](https://computefinder.net/free-compute)
 * Free tiers and trial credits on LLM inference APIs, 95 providers with limits, whether a card is required and dated source links, as open MIT data - [Free LLM API Hub](https://github.com/pacocartones/free-llm-api-hub)
