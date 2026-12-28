@@ -78,6 +78,7 @@ Ever had a laptop 💻 which is not powerful enough to run your models , forget 
 | Vast.ai | https://vast.ai | [pricing :label: ](https://cloud.vast.ai/create/) | - |
 | VoltageGPU | https://voltagegpu.com | [pricing :label: ](https://voltagegpu.com/pricing) | - |
 | VRAMfarm | https://vramfarm.com | [pricing :label: per-minute billing in EUR, RTX 3060 from €0.12/hr, RTX 4090 from €0.62/hr, RTX 5090 from €0.85/hr, A100 80GB from €1.50/hr, H100 from €5.55/hr; ComfyUI, vLLM, chat and text-to-speech templates; API and MCP server; EU company](https://vramfarm.com/en/pricing/) | - |
+| ZaoSeq Compute | https://compute.zaoseq.com/en/ | [pricing :label: per-second billing in TWD from prepaid balance, live prices visible without sign-up; one-click vLLM, Ollama and ComfyUI; MCP server with a spending cap](https://compute.zaoseq.com/en/prices/) | [Free research credit for university members and labs, by application](https://compute.zaoseq.com/en/research/) |
 
 
 # Deploy your model as a Web app
