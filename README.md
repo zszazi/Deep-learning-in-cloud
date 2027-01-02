@@ -16,6 +16,7 @@ Ever had a laptop 💻 which is not powerful enough to run your models , forget 
 | Ace Cloud | [acecloudhosting.com](https://www.acecloudhosting.com/) | [pay as you go](https://www.acecloudhosting.com/public-cloud/pricing/) | [$300 credits] (https://www.acecloudhosting.com/public-cloud/gpu/) |
 | Activeloop | https://www.activeloop.ai | - | - |
 | Alibaba cloud | https://www.alibabacloud.com/ | [Pay as you go](https://www.alibabacloud.com/product/gpu/pricing) | $300 [credits](https://www.alibabacloud.com/campaign/free-trial) |
+| All Server Prices | https://allserverprices.com/gpu | [Free price comparison :label: GPU servers from about 440 providers, price per GPU and hour by model and country, updated daily](https://allserverprices.com/gpu) | Free, no sign-up |
 | Apidly | https://apidly.com | [pricing :label: per-second billing from prepaid credit; ready-made templates (Jupyter, ComfyUI, Ollama, vLLM), spending limits and idle auto-stop; API, CLI, SDKs](https://apidly.com/pricing) | - |
 | Avian | https://avian.io/compute/ | [pricing :label: dedicated 8-GPU B200 from $3.42/GPU-hr and B300 from $4.23/GPU-hr, prepaid 12 to 36 month terms](https://avian.io/compute/) | - |
 | AWS Sagemaker | https://aws.amazon.com/sagemaker/ | [pricing :label: ](https://aws.amazon.com/sagemaker/pricing/) | [Free plans](https://aws.amazon.com/free/) |
